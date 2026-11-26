@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "text": "Then, in 2006, a stranger bet. CUDA: letting graphics chips do any kind of math.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 6.12,
+ "speech": [
+  [
+   0,
+   2.511
+  ],
+  [
+   3.084,
+   3.503
+  ],
+  [
+   3.82,
+   5.939
+  ],
+  [
+   6.059,
+   6.12
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

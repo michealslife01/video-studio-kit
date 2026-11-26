@@ -1,0 +1,23 @@
+{
+ "v": 2,
+ "text": "So without Jensen... who makes the next bet?",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 2.904,
+ "speech": [
+  [
+   0,
+   1.197
+  ],
+  [
+   1.512,
+   2.469
+  ],
+  [
+   2.837,
+   2.904
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

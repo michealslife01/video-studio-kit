@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "text": "Jensen cut deep, bet everything on one new chip... and it worked.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 4.008,
+ "speech": [
+  [
+   0,
+   1.052
+  ],
+  [
+   1.197,
+   2.689
+  ],
+  [
+   3.201,
+   3.686
+  ],
+  [
+   3.836,
+   4.008
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

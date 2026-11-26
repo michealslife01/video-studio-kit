@@ -1,0 +1,536 @@
+{
+  "title": {
+    "en": "Why Nvidia wouldn't survive without Jensen Huang"
+  },
+  "look": "stick",
+  "theme": "stick-light",
+  "format": "9:16",
+  "languages": [
+    "en"
+  ],
+  "captions": true,
+  "transition": "cut",
+  "flips": false,
+  "music": "ambient",
+  "arc": "payoff",
+  "outro": 0.8,
+  "characters": {
+    "jensen": {
+      "name": {
+        "en": "Jensen"
+      },
+      "desc": {
+        "en": "Nvidia co-founder and CEO, black tee like his leather jacket"
+      },
+      "kind": "stick",
+      "body": "tee",
+      "color": "#1c1c1f",
+      "shorts": "#1c1c1f",
+      "hat": "hair",
+      "hairColor": "#3a3a3a"
+    },
+    "*": {
+      "kind": "stick"
+    }
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "note": {
+        "en": "Jensen alone, NVIDIA title above, name badge"
+      },
+      "say": {
+        "en": "Nvidia is one of the most valuable companies on Earth. But it might not survive without one man."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 640,
+          "face": "smug",
+          "pose": "cross",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "text",
+          "id": "t",
+          "text": "NVIDIA",
+          "size": 120,
+          "x": 640,
+          "y": 230,
+          "color": "#76b900"
+        },
+        {
+          "type": "badge",
+          "id": "b",
+          "text": "JENSEN HUANG",
+          "role": "CEO SINCE 1993",
+          "x": 640,
+          "y": 690,
+          "on": {
+            "en": "survive"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "setup",
+      "note": {
+        "en": "1993: three founders at a diner booth"
+      },
+      "say": {
+        "en": "In 1993, Jensen started Nvidia in a Denny's booth, with two friends and one big idea."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 640,
+          "face": "happy",
+          "pose": "point",
+          "enter": "none"
+        },
+        {
+          "id": "chris",
+          "x": 380,
+          "face": "neutral",
+          "pose": "think",
+          "enter": "none"
+        },
+        {
+          "id": "curtis",
+          "x": 900,
+          "face": "happy",
+          "pose": "idle",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "text",
+          "id": "yr",
+          "text": "1993",
+          "size": 110,
+          "x": 640,
+          "y": 200
+        },
+        {
+          "type": "bulb",
+          "id": "idea",
+          "x": 640,
+          "y": 330,
+          "on": {
+            "en": "idea"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "escalation",
+      "note": {
+        "en": "First chip flops: chart crashes, hourglass, Jensen worried"
+      },
+      "say": {
+        "en": "Three years later, their first chip flopped. Nvidia was weeks from running out of money."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 960,
+          "face": "worried",
+          "pose": "head",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "chart",
+          "id": "c",
+          "trend": "crash",
+          "x": 470,
+          "y": 300,
+          "w": 300,
+          "h": 200,
+          "on": {
+            "en": "flopped"
+          }
+        },
+        {
+          "type": "hourglass",
+          "id": "h",
+          "x": 470,
+          "y": 560,
+          "dur": 4,
+          "on": {
+            "en": "weeks"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "escalation",
+      "keep": true,
+      "remove": [
+        "c",
+        "h"
+      ],
+      "note": {
+        "en": "He bets everything on one chip, a green check lands"
+      },
+      "say": {
+        "en": "Jensen cut deep, bet everything on one new chip... and it worked."
+      },
+      "props": [
+        {
+          "type": "check",
+          "id": "ok",
+          "x": 460,
+          "y": 330,
+          "scale": 1.6,
+          "on": {
+            "en": "worked"
+          }
+        }
+      ],
+      "change": [
+        {
+          "id": "jensen",
+          "on": {
+            "en": "worked"
+          },
+          "face": "joy",
+          "pose": "cheer"
+        }
+      ],
+      "cam": "still",
+      "hold": 0.4
+    },
+    {
+      "stage": "escalation",
+      "note": {
+        "en": "2006: Jensen holds up CUDA, a lit bulb"
+      },
+      "say": {
+        "en": "Then, in 2006, a stranger bet. CUDA: letting graphics chips do any kind of math."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 820,
+          "face": "smug",
+          "pose": "raise",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "text",
+          "id": "yr",
+          "text": "2006",
+          "size": 90,
+          "x": 640,
+          "y": 190
+        },
+        {
+          "type": "sign",
+          "id": "cuda",
+          "text": "CUDA",
+          "size": 70,
+          "x": 440,
+          "y": 400,
+          "on": {
+            "en": "CUDA"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "escalation",
+      "note": {
+        "en": "Investors frown, money flies out, flat chart"
+      },
+      "say": {
+        "en": "Wall Street hated it. Billions spent, year after year, on something almost nobody used."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 900,
+          "face": "neutral",
+          "pose": "hip",
+          "enter": "none"
+        },
+        {
+          "id": "inv1",
+          "x": 330,
+          "face": "angry",
+          "pose": "cross",
+          "enter": "none"
+        },
+        {
+          "id": "inv2",
+          "x": 520,
+          "face": "angry",
+          "pose": "point",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "money",
+          "id": "m",
+          "count": 5,
+          "x": 640,
+          "y": 250,
+          "on": {
+            "en": "Billions"
+          }
+        },
+        {
+          "type": "cross",
+          "id": "x",
+          "x": 430,
+          "y": 300,
+          "on": {
+            "en": "hated"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "secret",
+      "note": {
+        "en": "2012: an AI brain lights up on Nvidia chips"
+      },
+      "say": {
+        "en": "Then, in 2012, researchers trained an AI on Nvidia chips. And modern AI took off."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 860,
+          "face": "awe",
+          "pose": "up",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "text",
+          "id": "yr",
+          "text": "2012",
+          "size": 90,
+          "x": 640,
+          "y": 190
+        },
+        {
+          "type": "brain",
+          "id": "br",
+          "x": 470,
+          "y": 380,
+          "scale": 1.5,
+          "on": {
+            "en": "trained"
+          }
+        },
+        {
+          "type": "chart",
+          "id": "up",
+          "trend": "up",
+          "x": 470,
+          "y": 560,
+          "w": 360,
+          "h": 160,
+          "on": {
+            "en": "took"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "truth",
+      "note": {
+        "en": "A line of companies queue up for Nvidia chips"
+      },
+      "say": {
+        "en": "That one stubborn bet is why every AI company now lines up for Nvidia."
+      },
+      "layout": "lineup",
+      "count": 4,
+      "cast": [
+        {
+          "id": "p1",
+          "as": "jensen",
+          "face": "smug",
+          "pose": "hip"
+        }
+      ],
+      "props": [
+        {
+          "type": "arrow",
+          "id": "a",
+          "from": [
+            1150,
+            300
+          ],
+          "to": [
+            420,
+            300
+          ],
+          "curve": 0.1,
+          "on": {
+            "en": "lines"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "truth",
+      "note": {
+        "en": "Counter: about 60 direct reports"
+      },
+      "say": {
+        "en": "And he runs it his way. About sixty people report directly to him."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 640,
+          "face": "neutral",
+          "pose": "point",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "counter",
+          "id": "n",
+          "from": 0,
+          "to": 60,
+          "dur": 1.6,
+          "prefix": "~",
+          "label": "direct reports",
+          "x": 640,
+          "y": 150,
+          "accent": true,
+          "on": {
+            "en": "sixty"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "truth",
+      "note": {
+        "en": "Timeline 1993 to 2026, one CEO, question over successor"
+      },
+      "say": {
+        "en": "Thirty-three years. One CEO. And no public successor."
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 640,
+          "face": "neutral",
+          "pose": "idle",
+          "enter": "none"
+        }
+      ],
+      "props": [
+        {
+          "type": "timeline",
+          "id": "tl",
+          "items": [
+            "1993",
+            "2006",
+            "2012",
+            "2026"
+          ],
+          "x": 640,
+          "y": 170,
+          "w": 760
+        },
+        {
+          "type": "question",
+          "id": "q",
+          "x": 880,
+          "y": 380,
+          "on": {
+            "en": "successor"
+          }
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "elevation",
+      "note": {
+        "en": "Big words: the bets were his"
+      },
+      "say": {
+        "en": "Nvidia has brilliant engineers. But the bets that saved it, and made it, were his."
+      },
+      "props": [
+        {
+          "type": "words",
+          "id": "w",
+          "emph": [
+            "his"
+          ],
+          "size": 84,
+          "x": 640,
+          "y": 360
+        }
+      ],
+      "cam": "still"
+    },
+    {
+      "stage": "payoff",
+      "note": {
+        "en": "Jensen walks out, an empty stage and a question mark"
+      },
+      "say": {
+        "en": "So without Jensen... who makes the next bet?"
+      },
+      "cast": [
+        {
+          "id": "jensen",
+          "x": 640,
+          "face": "neutral",
+          "pose": "walk",
+          "enter": "none",
+          "then": [
+            {
+              "delay": 0.3,
+              "x": 1500,
+              "dur": 2.6
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "question",
+          "id": "q2",
+          "x": 640,
+          "y": 360,
+          "scale": 2,
+          "on": {
+            "en": "next"
+          }
+        }
+      ],
+      "cam": "still",
+      "hold": 1.4
+    }
+  ],
+  "pace": 0.75
+}

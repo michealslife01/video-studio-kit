@@ -1,0 +1,23 @@
+{
+ "v": 2,
+ "text": "And he runs it his way. About sixty people report directly to him.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 4.392,
+ "speech": [
+  [
+   0.093,
+   1.238
+  ],
+  [
+   1.664,
+   4.152
+  ],
+  [
+   4.331,
+   4.392
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

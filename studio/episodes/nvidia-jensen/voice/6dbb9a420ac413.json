@@ -1,0 +1,43 @@
+{
+ "v": 2,
+ "text": "Then, in 2012, researchers trained an AI on Nvidia chips. And modern AI took off.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 7.152,
+ "speech": [
+  [
+   0,
+   1.527
+  ],
+  [
+   1.952,
+   3.005
+  ],
+  [
+   3.095,
+   4.701
+  ],
+  [
+   4.796,
+   4.899
+  ],
+  [
+   5.301,
+   5.884
+  ],
+  [
+   5.968,
+   6.809
+  ],
+  [
+   6.919,
+   6.98
+  ],
+  [
+   7.083,
+   7.152
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

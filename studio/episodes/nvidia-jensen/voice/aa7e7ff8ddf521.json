@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "text": "In 1993, Jensen started Nvidia in a Denny's booth, with two friends and one big idea.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 7.08,
+ "speech": [
+  [
+   0,
+   1.411
+  ],
+  [
+   1.842,
+   4.469
+  ],
+  [
+   4.859,
+   6.893
+  ],
+  [
+   7.019,
+   7.08
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

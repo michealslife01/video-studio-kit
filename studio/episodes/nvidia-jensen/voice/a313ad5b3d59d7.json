@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "text": "Three years later, their first chip flopped. Nvidia was weeks from running out of money.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 5.4,
+ "speech": [
+  [
+   0,
+   0.983
+  ],
+  [
+   1.174,
+   2.224
+  ],
+  [
+   2.342,
+   2.404
+  ],
+  [
+   2.885,
+   5.182
+  ],
+  [
+   5.333,
+   5.4
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

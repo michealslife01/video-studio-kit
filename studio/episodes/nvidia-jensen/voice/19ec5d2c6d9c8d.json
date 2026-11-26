@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "text": "Nvidia is one of the most valuable companies on Earth. But it might not survive without one man.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 6.36,
+ "speech": [
+  [
+   0,
+   0.659
+  ],
+  [
+   0.766,
+   3.161
+  ],
+  [
+   3.242,
+   3.344
+  ],
+  [
+   3.843,
+   6.109
+  ],
+  [
+   6.293,
+   6.36
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

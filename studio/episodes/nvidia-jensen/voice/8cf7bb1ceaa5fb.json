@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "text": "That one stubborn bet is why every AI company now lines up for Nvidia.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 5.208,
+ "speech": [
+  [
+   0,
+   1.16
+  ],
+  [
+   1.498,
+   1.874
+  ],
+  [
+   2.096,
+   5.012
+  ],
+  [
+   5.141,
+   5.208
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

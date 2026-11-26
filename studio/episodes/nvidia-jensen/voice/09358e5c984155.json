@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "text": "Wall Street hated it. Billions spent, year after year, on something almost nobody used.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 5.808,
+ "speech": [
+  [
+   0,
+   1.087
+  ],
+  [
+   1.605,
+   2.39
+  ],
+  [
+   2.474,
+   3.393
+  ],
+  [
+   3.594,
+   5.433
+  ],
+  [
+   5.551,
+   5.808
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}

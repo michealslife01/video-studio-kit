@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "text": "Nvidia has brilliant engineers. But the bets that saved it, and made it, were his.",
+ "voice": "bf322df2096a46f18c579d0baa36f41d",
+ "model": "fish-audio/s2.1-pro-free:free",
+ "fileDur": 5.232,
+ "speech": [
+  [
+   0,
+   1.884
+  ],
+  [
+   1.991,
+   2.083
+  ],
+  [
+   2.55,
+   4.306
+  ],
+  [
+   4.434,
+   4.889
+  ],
+  [
+   4.97,
+   5.08
+  ],
+  [
+   5.163,
+   5.232
+  ]
+ ],
+ "stt": null,
+ "sttTried": false
+}
